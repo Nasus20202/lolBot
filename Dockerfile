@@ -1,4 +1,4 @@
-FROM python:3.15.3-alpine@sha256:175553738f1ad1983687e70147f7d76a60b7ae3a9adc642666f776f84db07484
+FROM python:3.15.3-alpine@sha256:79defbca72fb1a8063ec7d9e3da7d071d90ffffcb6b4672d3f86f49c3bafd161
 
 WORKDIR /app
 
